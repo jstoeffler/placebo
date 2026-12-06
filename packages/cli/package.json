@@ -45,14 +45,14 @@
     "smoke": "jiti scripts/smoke-runner.ts"
   },
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "0.3.283",
-    "commander": "^15.0.0",
+    "@anthropic-ai/claude-agent-sdk": "0.3.335",
+    "commander": "^15.1.0",
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
     "@placebo-eval/core": "workspace:*",
     "@placebo-eval/report": "workspace:*",
-    "tsdown": "^0.23.0",
-    "zod": "^4.6.5"
+    "tsdown": "^0.23.8",
+    "zod": "^4.6.7"
   }
 }
